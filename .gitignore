@@ -1,0 +1,24 @@
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 环境变量敏感文件 (非常重要，防止 key 泄漏)
+.env
+
+# 自动生成的大型/解析依赖图数据
+data/*.json
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# IDE/编辑器配置
+.vscode/
+.idea/
+*.swp
